@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="botapi",
-    version="2026.12.10",
+    version="2026.12.11",
     install_requires=[
         "httpx",
         "pydantic",
